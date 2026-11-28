@@ -524,9 +524,9 @@ Widget buildHeader() {
                 begin: Alignment.centerLeft,
                 end: Alignment.centerRight,
                 colors: [
-                  const Color(0xFF064E3B).withOpacity(0.95),
-                  const Color(0xFF064E3B).withOpacity(0.70),
-                  const Color(0xFF064E3B).withOpacity(0.20),
+                  const Color(0xFF064E3B).withValues(alpha: 0.95),
+                  const Color(0xFF064E3B).withValues(alpha: 0.70),
+                  const Color(0xFF064E3B).withValues(alpha: 0.20),
                   Colors.transparent,
                 ],
                 stops: const [0.0, 0.35, 0.65, 1.0],
@@ -693,7 +693,7 @@ Widget buildHeader() {
           borderRadius: BorderRadius.circular(18),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.045),
+              color: Colors.black.withValues(alpha: 0.045),
               blurRadius: 13,
               offset: const Offset(0, 5),
             ),
@@ -984,7 +984,7 @@ Widget buildHeader() {
         borderRadius: BorderRadius.circular(20),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.035),
+            color: Colors.black.withValues(alpha: 0.035),
             blurRadius: 12,
             offset: const Offset(0, 4),
           ),
@@ -1005,7 +1005,7 @@ Widget buildHeader() {
           ),
           const SizedBox(height: 9),
           DropdownButtonFormField<Mountain>(
-            value: selectedMountain,
+            initialValue: selectedMountain,
             isExpanded: true,
             decoration: inputDecoration('Pilih gunung'),
             items: mountainList.map((mountain) {
@@ -1028,7 +1028,7 @@ Widget buildHeader() {
           ),
           const SizedBox(height: 9),
           DropdownButtonFormField<String>(
-            value: originCity,
+            initialValue: originCity,
             isExpanded: true,
             decoration: inputDecoration(
               'Pilih kota asal',
@@ -1131,7 +1131,7 @@ Widget buildHeader() {
           ),
           const SizedBox(height: 9),
           DropdownButtonFormField<String>(
-            value: hikingStyle,
+            initialValue: hikingStyle,
             isExpanded: true,
             decoration: inputDecoration('Pilih gaya pendakian'),
             items: styles.map((style) {
